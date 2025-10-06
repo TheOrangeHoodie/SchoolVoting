@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nieoficjalne Głosowanie SP11</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <h1>Nieoficjalne Głosowanie SP11</h1>
+    <h2>Dnia: 1 października</h2>
+    <form action="POST" id="votingForm">
+        <label for="votingCode">Kod Głosu:</label>
+        <input type="text" id="votingCode" name="code" placeholder="ABCD-1234...", maxlength="9">
+
+        <h3>Wybierz swojego kandydata:</h3>
+        <div class="candidates">
+            <div class="candidate">
+                <label>
+                    <input type="radio" name="vote" value="nadia-guzek">
+                    Nadia Guzek
+                </label>
+            </div>
+            <div class="candidate">
+                <label>
+                    <input type="radio" name="vote" value="nadia-guzek">
+                    Alicja Pustelak
+                </label>
+            </div>
+            <div class="candidate">
+                <label>
+                    <input type="radio" name="vote" value="nadia-guzek">
+                    Cebulak
+                </label>
+            </div>
+            <div class="candidate">
+                <label>
+                    <input type="radio" name="vote" value="nadia-guzek">
+                    C4
+                </label>
+            </div>
+
+            <button type="submit">Zagłosuj!</button>
+    </form>
+    <p>Udało się! Oddałeś swój głos!</p>
+
+    <footer>
+        <p>&copy; 2025 Nieoficjalne Głosowanie SP11</p>
+    </footer>
+    
+
+</body>
+</html>
